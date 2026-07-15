@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BMI-Rechner</title>
+<meta name="description" content="Body-Mass-Index berechnen und einordnen.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚖️</text></svg>">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <header class="app-header">
+      <h1>⚖️ BMI-Rechner</h1>
+      <p class="subtitle">Body-Mass-Index berechnen — als grobe Orientierung, keine medizinische Beratung.</p>
+    </header>
+
+    <section class="form">
+      <label>
+        Größe (cm)
+        <input type="number" id="heightInput" min="50" max="250" value="175">
+      </label>
+      <label>
+        Gewicht (kg)
+        <input type="number" id="weightInput" min="20" max="300" value="70">
+      </label>
+    </section>
+
+    <section class="result">
+      <span class="bmi-value" id="bmiValue">–</span>
+      <span class="bmi-category" id="bmiCategory">–</span>
+
+      <div class="scale">
+        <div class="scale-bar">
+          <div class="scale-zone under"></div>
+          <div class="scale-zone normal"></div>
+          <div class="scale-zone over"></div>
+          <div class="scale-zone obese"></div>
+          <div class="scale-marker" id="scaleMarker"></div>
+        </div>
+        <div class="scale-labels">
+          <span>18.5</span>
+          <span>25</span>
+          <span>30</span>
+        </div>
+      </div>
+    </section>
+
+    <footer class="app-footer">
+      <p class="note">BMI ist ein grober Richtwert und berücksichtigt z. B. Muskelanteil nicht. Bei Fragen zu deiner Gesundheit wende dich an eine Ärztin oder einen Arzt.</p>
+      <a href="https://74faruk.github.io" target="_blank" rel="noopener">← Zurück zum Portfolio</a>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
